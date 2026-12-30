@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huhexplained.github.io/sitemap.xml
